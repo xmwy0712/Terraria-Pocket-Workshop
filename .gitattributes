@@ -1,0 +1,5 @@
+* text=auto
+*.cs -text
+*.config -text
+*.png binary
+*.md text eol=lf

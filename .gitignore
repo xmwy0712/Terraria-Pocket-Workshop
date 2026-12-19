@@ -1,0 +1,11 @@
+build/
+bin/
+obj/
+.vs/
+*.user
+*.dll
+*.exe
+*.zip
+*.pdb
+*.hotkey.ini
+*.tmp
